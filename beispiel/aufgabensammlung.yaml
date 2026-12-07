@@ -1,0 +1,13 @@
+category: public
+
+name: "Beispielaufgabensammlung"
+secret: "beispiel"
+duration_minutes: 0
+
+language: blockly
+
+tasks:
+  "In der Bibliothek":
+    "Roboter-Aufgabe": {stars: 4}
+  "Aufgabe Zwei":
+    "Text-Aufgabe": {stars: 4}

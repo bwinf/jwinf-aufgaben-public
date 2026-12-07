@@ -7,15 +7,8 @@ duration_minutes: 60
 language: python
 
 tasks:
-  "Roboter – Sequenz":
-    "01.02 Befehlsfolgen - Objekte im Weltraum": {stars: 2}
+  "Aufgabe 1":
+    "../../training/03_Bedingte_Anweisungen_Einfuehrung/03_Fischen/": {stars: 4}
 
-  "Roboter – Wiederholungen":
-    "02.01 Wiederholungen": {stars: 3}
-
-  "Roboter – Verzweigungen und logische Verknüpfungen":
-    "08.02 Logische Verknüpfung": {stars: 3}
-
-  "Text – Variablen, Verzweigungen und bedingte Wiederholung":
-    "10.03 Rucksack": {stars: 4}
-    "11.04 Lexikographisch": {stars: 4}
+  "Aufgabe 2":
+    "../../jwinf-aufgaben-public/training/05_Wiederholungen-Uebung/03_StraßeSichern/": {stars: 4}

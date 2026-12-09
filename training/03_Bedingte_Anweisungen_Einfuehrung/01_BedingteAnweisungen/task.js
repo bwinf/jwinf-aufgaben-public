@@ -1,5 +1,5 @@
 function initTask(subTask) {
-var cellSide = 60;
+   var cellSide = 60;
    subTask.gridInfos = {
       context: "robot",
       hideSaveOrLoad: true,
@@ -8,14 +8,14 @@ var cellSide = 60;
       conceptViewer: true,
       contextType: "paint",
       maxInstructions: {
-         easy:10,
-         medium:12,
-         hard:16,
+         easy: 10,
+         medium: 12,
+         hard: 16,
       },
       includeBlocks: {
          groupByCategory: false,
          generatedBlocks: {
-            robot: { 
+            robot: {
                shared: ["east", "dropObject", "onContainer"],
                medium: ["north", "south"],
                hard: ["north", "south"]
@@ -39,15 +39,15 @@ var cellSide = 60;
       ignoreInvalidMoves: false,
       checkEndEveryTurn: false,
       //checkEndCondition: robotEndConditions.checkMarkersPainted,
-      computeGrade: function(context, message) {
-        var rate = 0;
-        if (context.success) {
-          rate = 1;
-        }
-        return {
-          successRate: rate,
-          message: message
-        };
+      computeGrade: function (context, message) {
+         var rate = 0;
+         if (context.success) {
+            rate = 1;
+         }
+         return {
+            successRate: rate,
+            message: message
+         };
       }
    };
 
@@ -55,40 +55,40 @@ var cellSide = 60;
       easy: [
          {
             tiles: [
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-                   [1, 1, 1, 2, 1, 1, 2, 2, 2, 1, 1, 2, 2, 1, 2, 1],
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-               ],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+               [1, 1, 1, 2, 1, 1, 2, 2, 2, 1, 1, 2, 2, 1, 2, 1],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            ],
             initItems: [
-                  { row: 1, col: 0, type: "robot" }
-               ]
+               { row: 1, col: 0, type: "robot" }
+            ]
          }
       ],
       medium: [
          {
             tiles: [
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-                   [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
-                   [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-               ],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+               [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
+               [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            ],
             initItems: [
-                  { row: 2, col: 0, type: "robot" }
-               ]
+               { row: 2, col: 0, type: "robot" }
+            ]
          }
       ],
       hard: [
          {
             tiles: [
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-                   [1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1],
-                   [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
-                   [1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 2, 1],
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-               ],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+               [1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1],
+               [1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1],
+               [1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 2, 1],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            ],
             initItems: [
-                  { row: 2, col: 0, type: "robot" }
-               ]
+               { row: 2, col: 0, type: "robot" }
+            ]
          }
       ]
    };
@@ -96,20 +96,20 @@ var cellSide = 60;
    initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: false,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: false,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };
 
-   
+

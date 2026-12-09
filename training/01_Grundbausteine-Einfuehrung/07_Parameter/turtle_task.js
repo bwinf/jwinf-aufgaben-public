@@ -45,7 +45,7 @@ function initTask(subTask) {
                   empty++;
             }
 
-            if (delta < Math.min(fill,empty) * 0.01) {
+            if (delta < Math.min(fill, empty) * 0.01) {
                context.success = true;
                throw(window.languageStrings.messages.paintingCorrect);
             }
@@ -73,32 +73,32 @@ function initTask(subTask) {
 
    subTask.data = {
       easy: [{
-          drawSolution : function(turtle) {turtle.move(2); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(4); },
-         }],
-         medium: [{
-             drawSolution : function(turtle) {turtle.move(1); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(4); turtle.turn(270); turtle.move(1);},
-         }],
-         hard: [{
-             drawSolution : function(turtle) {turtle.move(1); turtle.turn(270); turtle.move(0.5); turtle.turn(90); turtle.move(0.5); turtle.turn(90); turtle.move(2.5); turtle.turn(90); turtle.move(1.5);},
-         }],
+         drawSolution: function (turtle) { turtle.move(2); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(4); },
+      }],
+      medium: [{
+         drawSolution: function (turtle) { turtle.move(1); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(2); turtle.turn(90); turtle.move(4); turtle.turn(270); turtle.move(1); },
+      }],
+      hard: [{
+         drawSolution: function (turtle) { turtle.move(1); turtle.turn(270); turtle.move(0.5); turtle.turn(90); turtle.move(0.5); turtle.turn(90); turtle.move(2.5); turtle.turn(90); turtle.move(1.5); },
+      }],
    };
 
    initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: true,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: true,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };
 

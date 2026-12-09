@@ -38,20 +38,20 @@ function initTask(subTask) {
       easy: [
          {
             tiles: [
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-                   [1, 1, 1, 1, 2, 2, 1, 1, 1, 1],
-                   [1, 1, 1, 2, 1, 1, 2, 1, 1, 1],
-                   [1, 1, 2, 1, 1, 1, 1, 2, 1, 1],
-                   [1, 2, 1, 1, 1, 1, 1, 1, 2, 1],
-                   [1, 2, 1, 1, 1, 1, 1, 1, 2, 1],
-                   [1, 2, 1, 1, 2, 2, 1, 1, 2, 1],
-                   [1, 2, 1, 1, 2, 2, 1, 1, 2, 1],
-                   [1, 2, 2, 2, 2, 2, 2, 2, 2, 1],
-                   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-               ],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+               [1, 1, 1, 1, 2, 2, 1, 1, 1, 1],
+               [1, 1, 1, 2, 1, 1, 2, 1, 1, 1],
+               [1, 1, 2, 1, 1, 1, 1, 2, 1, 1],
+               [1, 2, 1, 1, 1, 1, 1, 1, 2, 1],
+               [1, 2, 1, 1, 1, 1, 1, 1, 2, 1],
+               [1, 2, 1, 1, 2, 2, 1, 1, 2, 1],
+               [1, 2, 1, 1, 2, 2, 1, 1, 2, 1],
+               [1, 2, 2, 2, 2, 2, 2, 2, 2, 1],
+               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            ],
             initItems: [
-                  { row: 9, col: 0, type: "robot" }
-               ]
+               { row: 9, col: 0, type: "robot" }
+            ]
          }
       ]
    };
@@ -59,20 +59,20 @@ function initTask(subTask) {
    initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: true,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: true,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };
 
-   
+

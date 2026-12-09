@@ -1,6 +1,6 @@
 function initTask(subTask) {
   subTask.gridInfos = {
-      context: "turtle",
+    context: "turtle",
     hideSaveOrLoad: true,
     actionDelay: 200,
     includeBlocks: {
@@ -33,8 +33,8 @@ function initTask(subTask) {
       },
       variablesOnlyBlocks: ['get'],
       pythonAdditionalFunctions: {
-       shared: ["range"]
-    }
+        shared: ["range"]
+      }
     },
     overlayFileName: "grid2.png",
     turtleStepSize: 2,
@@ -45,7 +45,7 @@ function initTask(subTask) {
     },
     blocklyColourTheme: "bwinf",
     checkEndEveryTurn: false,
-    checkEndCondition: function(context, lastTurn) {
+    checkEndCondition: function (context, lastTurn) {
       if (lastTurn) {
         var userImage = context.turtle.invisibleTurtle.drawingContext.getImageData(0, 0, 300, 300);
         var solutionImage = context.turtle.invisibleSolutionTurtle.drawingContext.getImageData(0, 0, 300, 300);
@@ -74,7 +74,7 @@ function initTask(subTask) {
         }
       }
     },
-    computeGrade: function(context, message) {
+    computeGrade: function (context, message) {
       var rate = 0;
       if (context.success) {
         rate = 1;
@@ -92,7 +92,7 @@ function initTask(subTask) {
 
   subTask.data = {
     easy: [{
-      drawSolution: function(turtle) {
+      drawSolution: function (turtle) {
         turtle.move(2);
         turtle.turn(72);
         turtle.move(2);
@@ -105,7 +105,7 @@ function initTask(subTask) {
       },
     }],
     medium: [{
-      drawSolution: function(turtle) {
+      drawSolution: function (turtle) {
         for (var i = 1; i < 8; i++) {
           turtle.move(i);
           turtle.turn(72);
@@ -113,7 +113,7 @@ function initTask(subTask) {
       },
     }],
     hard: [{
-      drawSolution: function(turtle) {
+      drawSolution: function (turtle) {
         for (var i = 1; i < 8; i++) {
           turtle.set_colour("red");
           turtle.move(i);
@@ -125,25 +125,25 @@ function initTask(subTask) {
           turtle.turn(72);
         }
       },
-    }, ],
+    },],
   };
 
   initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: false,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+  language: "de-DE",
+  platform: "blockly",
+  canChangePlatform: false,
+  showStepper: true,
+  showStack: false,
+  showViews: true,
+  showIO: true,
+  controls: { reload: false },
+  hideSettings: true,
+  jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };
 

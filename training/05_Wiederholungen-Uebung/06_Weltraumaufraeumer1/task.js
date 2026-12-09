@@ -22,9 +22,9 @@ function initTask(subTask) {
             label: {
                "onObject": "auf Weltraumschrott",
                "withdrawObject": "hebe Weltraumschrott auf",
-             },
-            }
-         },
+            },
+         }
+      },
       //Hier kann angegeben werden, welche Blöcke für die Aufgabe zur Verfügung stehen.
       includeBlocks: {
          //Bei true werden die Blöcke nach Kategorien gruppiert. 
@@ -34,10 +34,10 @@ function initTask(subTask) {
          generatedBlocks: {
             //Hier stehen für alle Versionen die gleichen Blöcke zur Verfügung
             robot: {
-               shared:[ "withdrawObject", "onObject", "forward"],
-               easy:[],
+               shared: ["withdrawObject", "onObject", "forward"],
+               easy: [],
                medium: ["left", "right", "turnAround"],
-               hard: ["left", "right", "turnAround", "obstacleInFront" ]
+               hard: ["left", "right", "turnAround", "obstacleInFront"]
             }
          },
          //Allgemeine Blöcke wie Bedingungen und Schleifen.
@@ -45,10 +45,10 @@ function initTask(subTask) {
             includeAll: false,
             wholeCategories: [],
             singleBlocks: {
-               shared: ["controls_if", ],
+               shared: ["controls_if",],
                easy: ["controls_repeat"],
                medium: ["controls_repeat"],
-               hard: ["controls_repeat","controls_untilWhile"]
+               hard: ["controls_repeat", "controls_untilWhile"]
             }
          }
       }
@@ -63,7 +63,7 @@ function initTask(subTask) {
          //3 ist zum Beispiel Sterne und 4 ein Object, welches eingesammelt werden soll
          tiles: [
             [1, 1, 4, 1, 4, 1, 5, 7, 1, 1],
-            
+
          ],
          //Definieren, wo der Roboter starten soll
          //dir: Gibt die Richtung an, in die der Roboter bei Start schaut
@@ -72,22 +72,22 @@ function initTask(subTask) {
             col: 0,
             dir: 0,
             type: "robot"
-         }, ]
+         },]
       },
       {
-      tiles: [
-         [1, 1, 1, 1, 4, 1, 5, 7, 4, 1],
-         
-      ],
-      //Definieren, wo der Roboter starten soll
-      //dir: Gibt die Richtung an, in die der Roboter bei Start schaut
-      initItems: [{
-         row: 0,
-         col: 0,
-         dir: 0,
-         type: "robot"
-      }, ]
-   }],
+         tiles: [
+            [1, 1, 1, 1, 4, 1, 5, 7, 4, 1],
+
+         ],
+         //Definieren, wo der Roboter starten soll
+         //dir: Gibt die Richtung an, in die der Roboter bei Start schaut
+         initItems: [{
+            row: 0,
+            col: 0,
+            dir: 0,
+            type: "robot"
+         },]
+      }],
       //Version ***
       medium: [{
          tiles: [
@@ -148,29 +148,29 @@ function initTask(subTask) {
             dir: 0,
             type: "robot"
          }]
-       },
-         {
-            tiles: [
-               [1, 7, 1, 4, 1, 1, 1, 1, 1, 1],
-               [1, 4, 1, 1, 1, 1, 7, 1, 4, 1],
-               [1, 7, 1, 1, 5, 1, 1, 1, 1, 1],
-               [1, 4, 7, 1, 1, 1, 1, 1, 1, 1],
-               [1, 1, 1, 7, 5, 1, 1, 1, 7, 1],
-               [1, 4, 1, 1, 1, 1, 5, 1, 4, 1],
-               [1, 1, 7, 1, 5, 1, 1, 1, 1, 1],
-               [1, 4, 1, 1, 1, 1, 1, 7, 1, 1],
-               [1, 1, 1, 1, 5, 1, 1, 1, 5, 1],
-               [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-            ],
-            initItems: [{
-               row: 0,
-               col: 0,
-               dir: 0,
-               type: "robot"
-            }]
-         }
+      },
+      {
+         tiles: [
+            [1, 7, 1, 4, 1, 1, 1, 1, 1, 1],
+            [1, 4, 1, 1, 1, 1, 7, 1, 4, 1],
+            [1, 7, 1, 1, 5, 1, 1, 1, 1, 1],
+            [1, 4, 7, 1, 1, 1, 1, 1, 1, 1],
+            [1, 1, 1, 7, 5, 1, 1, 1, 7, 1],
+            [1, 4, 1, 1, 1, 1, 5, 1, 4, 1],
+            [1, 1, 7, 1, 5, 1, 1, 1, 1, 1],
+            [1, 4, 1, 1, 1, 1, 1, 7, 1, 1],
+            [1, 1, 1, 1, 5, 1, 1, 1, 5, 1],
+            [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+         ],
+         initItems: [{
+            row: 0,
+            col: 0,
+            dir: 0,
+            type: "robot"
+         }]
+      }
 
-   ],
+      ],
       //Version ****
       hard: [{
          tiles: [
@@ -252,7 +252,7 @@ function initTask(subTask) {
             type: "robot"
          }]
       }
-   ]
+      ]
    };
 
    initBlocklySubTask(subTask);
@@ -261,18 +261,18 @@ function initTask(subTask) {
 //Laden der definierten Informationen
 //2. Parameter: Die Liste gibt an, welche Versionen es gibt
 //3. Parameter: Gibt an bei welcher Version gestartet wird. Bei null wird bei basic gestartet
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: true,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: true,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };

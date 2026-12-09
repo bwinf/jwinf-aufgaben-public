@@ -16,7 +16,7 @@ function initTask(subTask) {
       includeBlocks: {
          groupByCategory: false,
          generatedBlocks: {
-            robot: { 
+            robot: {
                shared: ["east", "west", "dropObject"],
                medium: ["north"],
                hard: ["north", "south"]
@@ -48,7 +48,7 @@ function initTask(subTask) {
             row: 1,
             col: 0,
             type: "robot"
-         }, ]
+         },]
       }],
       medium: [{
          tiles: [
@@ -67,7 +67,7 @@ function initTask(subTask) {
             row: 8,
             col: 0,
             type: "robot"
-         }, ]
+         },]
       }],
       hard: [{
          tiles: [
@@ -83,25 +83,25 @@ function initTask(subTask) {
             row: 6,
             col: 0,
             type: "robot"
-         }, ]
+         },]
       }]
    };
 
    initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: false,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: false,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };

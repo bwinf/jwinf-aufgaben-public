@@ -32,7 +32,7 @@ function initTask(subTask) {
         },
         // Weitere allgemeine Bausteine für jeweilige Versionen
         singleBlocks: {
-          shared: ["controls_repeat_ext", "math_number", "math_arithmetic", ],
+          shared: ["controls_repeat_ext", "math_number", "math_arithmetic"],
           medium: ["procedures_defnoreturn"],
           hard: ["controls_for", "procedures_defnoreturn"]
         },
@@ -204,24 +204,24 @@ function initTask(subTask) {
 
 
       }
-    }, ],
+    },],
   };
 
   initBlocklySubTask(subTask);
 }
 // Laden der definierten Informationen
 window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: true,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+  language: "de-DE",
+  platform: "blockly",
+  canChangePlatform: false,
+  showStepper: true,
+  showStack: true,
+  showViews: true,
+  showIO: true,
+  controls: { reload: false },
+  hideSettings: true,
+  jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };

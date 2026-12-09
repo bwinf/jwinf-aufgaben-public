@@ -84,9 +84,9 @@ function initTask(subTask) {
 }
 
 window.initBlocklySubTask = function () {};
-window.taskData = {};
+window.taskData = window.taskData || {};
 window.taskData.waitInit = function () { initTask(window.taskData); };
-window.taskData.codecastParameters = {
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
     language: "de-DE",
     platform: "blockly",
     canChangePlatform: false,

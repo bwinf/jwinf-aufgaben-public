@@ -78,56 +78,56 @@ function initTask(subTask) {
 
    subTask.data = {
       easy: [{
-            tiles: [
-               [1, 4, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1]
-            ],
-            initItems: [{
-               row: 0,
-               col: 0,
-               type: "robot"
-            }, ]
-         },
-         {
-            tiles: [
-               [1, 4, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1]
-            ],
-            initItems: [{
-               row: 0,
-               col: 0,
-               type: "robot"
-            }, ]
-         }
+         tiles: [
+            [1, 4, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1]
+         ],
+         initItems: [{
+            row: 0,
+            col: 0,
+            type: "robot"
+         },]
+      },
+      {
+         tiles: [
+            [1, 4, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1]
+         ],
+         initItems: [{
+            row: 0,
+            col: 0,
+            type: "robot"
+         },]
+      }
       ],
       medium: [{
-            tiles: [
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 1, 1, 1, 1, 1, 1],
-            ],
-            initItems: [{
-               row: 0,
-               col: 0,
-               type: "robot"
-            }, ]
-         },
-         {
-            tiles: [
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 4, 1, 1, 3, 1, 1],
-               [1, 1, 1, 1, 1, 1, 1],
-            ],
-            initItems: [{
-               row: 0,
-               col: 0,
-               type: "robot"
-            }, ]
-         }
+         tiles: [
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 1, 1, 1, 1, 1, 1],
+         ],
+         initItems: [{
+            row: 0,
+            col: 0,
+            type: "robot"
+         },]
+      },
+      {
+         tiles: [
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 4, 1, 1, 3, 1, 1],
+            [1, 1, 1, 1, 1, 1, 1],
+         ],
+         initItems: [{
+            row: 0,
+            col: 0,
+            type: "robot"
+         },]
+      }
       ],
       hard: [{
          tiles: [
@@ -143,27 +143,29 @@ function initTask(subTask) {
             row: 0,
             col: 0,
             type: "robot"
-         }, ]
+         },]
       }]
    };
 
    initBlocklySubTask(subTask);
 }
 
-window.initBlocklySubTask = function () {};
-window.taskData = {};
-window.taskData.waitInit = function () { initTask(window.taskData);
-   function ccTask(){try{return window.Codecast.environments.main.store.getState().task;}catch(e){return null;}}
-   try{Object.defineProperty(window.taskData,"level",{configurable:true,get:function(){var t=ccTask();return t?t.currentLevel:undefined;},set:function(){}});Object.defineProperty(window.taskData,"iTestCase",{configurable:true,get:function(){var t=ccTask();return(t&&t.currentTestId!=null)?t.currentTestId:0;},set:function(){}});}catch(e){} };
-window.taskData.codecastParameters = {
-    language: "de-DE",
-    platform: "blockly",
-    canChangePlatform: false,
-    showStepper: true,
-    showStack: true,
-    showViews: true,
-    showIO: true,
-    controls: { reload: false },
-    hideSettings: true,
-    jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
+window.initBlocklySubTask = function () { };
+window.taskData = window.taskData || {};
+window.taskData.waitInit = function () {
+   initTask(window.taskData);
+   function ccTask() { try { return window.Codecast.environments.main.store.getState().task; } catch (e) { return null; } }
+   try { Object.defineProperty(window.taskData, "level", { configurable: true, get: function () { var t = ccTask(); return t ? t.currentLevel : undefined; }, set: function () { } }); Object.defineProperty(window.taskData, "iTestCase", { configurable: true, get: function () { var t = ccTask(); return (t && t.currentTestId != null) ? t.currentTestId : 0; }, set: function () { } }); } catch (e) { }
+};
+window.taskData.codecastParameters = window.taskData.codecastParameters || {
+   language: "de-DE",
+   platform: "blockly",
+   canChangePlatform: false,
+   showStepper: true,
+   showStack: true,
+   showViews: true,
+   showIO: true,
+   controls: { reload: false },
+   hideSettings: true,
+   jwinfMenu: { copyPaste: true, undoRedo: true, svgExport: true }
 };

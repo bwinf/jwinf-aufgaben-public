@@ -1,0 +1,51 @@
+category: public
+
+name: "Aufgabensammlung für den Programmiertest"
+secret: "Inf_GK_2_11-Inf_GK_2"
+duration_minutes: 60
+team_participation: false
+
+language: python
+
+tasks:
+  "Aufgabe 1":
+    "../../training/01_Grundbausteine-Einfuehrung/03_Befehlsfolgen-Murmeln/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/70
+    # Aufgabe Murmeln: https://jwinf.de/task/1881
+
+  "Aufgabe 2":
+    "../../training/02_Wiederholung_mit_fester_Anzahl_Einfuehrung/03_MehrWiederholungen/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/546
+    # Aufgabe Inseln: https://jwinf.de/task/1888
+
+  "Aufgabe 3":
+    "../../training/03_Bedingte_Anweisungen_Einfuehrung/03_Fischen/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/547
+    # Aufgabe Fischen: https://jwinf.de/task/1890
+
+  "Aufgabe 4":
+    "../../training/04_Wiederholungen_mit_Bedingung/02_SolangeBis-Murmeln/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/210
+    # Aufgabe Transportroboter: https://jwinf.de/task/1897
+
+  "Aufgabe 5":
+    "../../training/09_Wiederholungen_mit_Zählvariable/02_Schlange/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/548
+    # Aufgabe Schlange: https://jwinf.de/task/1904
+
+  "Aufgabe 6":
+    "../../training/07_EinAusgabe-Einfuehrung/01_TextAusgeben/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/427
+    # Aufgabe Text ausgeben: https://jwinf.de/task/2135
+
+  "Aufgabe 7":
+    "../../training/08_VariablenLogik-Einfuehrung/02_LogischeVerknuepfung/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/428
+    # Aufgabe Logische Verknüpfung: https://jwinf.de/task/2141
+
+  "Aufgabe 8":
+    "../../training/12_Funktionen-Einfuehrung/02_Blumen/": {stars: 4}
+    # Trainingsbereich: https://jwinf.de/contest/training/465
+    # Aufgabe Blumen: https://jwinf.de/task/2272
+    
+message: "<h3 class='title is-5'>Wusstest du schon, …</h3><p>… dass du Programme zwischen den verschiedenen Aufgabenversionen <b>kopieren</b> kannst? Nutze dazu einfach das Aufgabenmenü, oben rechts in der Aufgabe, oder die Tastenkürzel Strg+C und Strg+V (Cmd+C und Cmd+V).</p>"

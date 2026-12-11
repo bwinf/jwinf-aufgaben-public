@@ -1,0 +1,13 @@
+category: public
+
+name: "Klassenarbeit Nr.1"
+secret: "ka1"
+duration_minutes: 30
+
+language: blockly
+
+tasks:
+  "Aufgabe 4":
+    "../../training/03_Bedingte_Anweisungen_Einfuehrung/04_Rasenroboter": {stars: 4}
+  "Aufgabe 5":
+   "../../training/06_BedingteAnweisungen-Uebung/03_FindeDenWegZumSee": {stars: 4}
